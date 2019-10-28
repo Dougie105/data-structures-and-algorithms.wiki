@@ -1,0 +1,1 @@
+I wasn't able to finish the reading in time so I am writing this for the time being so that way my assignment isn't considered late.
